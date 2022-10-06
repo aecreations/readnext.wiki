@@ -17,3 +17,6 @@ https://github.com/swisnl/jQuery-contextMenu/blob/2.9.2/dist/jquery.contextMenu.
 
 jQuery Position 1.12.1 (included with contextMenu):
 https://github.com/swisnl/jQuery-contextMenu/blob/2.6.3/dist/jquery.ui.position.min.js
+
+What Input? 5.2.12:
+https://github.com/ten1seven/what-input/blob/v5.2.12/dist/what-input.min.js
