@@ -3,14 +3,14 @@ Links to Third-Party Source Files
 Dexie 3.2.0:
 https://github.com/dexie/Dexie.js/blob/v3.2.0/dist/dexie.min.js
 
-DOMPurify 2.3.10:
-https://github.com/cure53/DOMPurify/blob/2.3.10/dist/purify.min.js
+DOMPurify 2.4.0:
+https://github.com/cure53/DOMPurify/blob/2.4.0/dist/purify.min.js
 
 JavaScript MD5 2.19.0:
 https://github.com/blueimp/JavaScript-MD5/blob/v2.19.0/js/md5.min.js
 
-jQuery 3.6.0:
-https://code.jquery.com/jquery-3.6.0.min.js
+jQuery 3.6.1:
+https://code.jquery.com/jquery-3.6.1.min.js
 
 jQuery contextMenu 2.9.2:
 https://github.com/swisnl/jQuery-contextMenu/blob/2.9.2/dist/jquery.contextMenu.min.js
