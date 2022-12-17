@@ -1,4 +1,4 @@
-**Read Next: The reading list that syncs to the cloud**
+### Read Next: The reading list that syncs to the cloud
 
 Save your web pages for reading later with Read Next. Browse your unread links from the reading list sidebar, and pick up from where you left off on your other devices by syncing your reading list to the cloud.
 
