@@ -6,6 +6,6 @@ Learn more and install the Firefox extension from the [AE Creations website](htt
 
 ## News
 
-### Read Next 1.0 - Now Available
+### Read Next 1.0.1 - Now Available
 
 More information and instructions on how to download and install it can be found in the [AE Creations blog](https://aecreations.blogspot.ca/search/label/readnext+release).
