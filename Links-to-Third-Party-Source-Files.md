@@ -3,8 +3,8 @@ Links to Third-Party Source Files
 Dexie 3.2.0:
 https://github.com/dexie/Dexie.js/blob/v3.2.0/dist/dexie.min.js
 
-DOMPurify 3.0.6:
-https://github.com/cure53/DOMPurify/blob/3.0.6/dist/purify.min.js
+DOMPurify 3.0.9:
+https://github.com/cure53/DOMPurify/blob/3.0.9/dist/purify.min.js
 
 JavaScript MD5 2.19.0:
 https://github.com/blueimp/JavaScript-MD5/blob/v2.19.0/js/md5.min.js
