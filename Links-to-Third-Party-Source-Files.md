@@ -9,8 +9,8 @@ https://github.com/cure53/DOMPurify/blob/3.2.3/dist/purify.min.js
 JavaScript MD5 2.19.0:
 https://github.com/blueimp/JavaScript-MD5/blob/v2.19.0/js/md5.min.js
 
-jQuery 3.7.0:
-https://code.jquery.com/jquery-3.7.0.min.js
+jQuery 3.7.1:
+https://code.jquery.com/jquery-3.7.1.min.js
 
 jQuery contextMenu 2.9.2:
 https://github.com/swisnl/jQuery-contextMenu/blob/2.9.2/dist/jquery.contextMenu.min.js
