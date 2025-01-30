@@ -1,7 +1,7 @@
 Links to Third-Party Source Files
 
-Dexie 3.2.0:
-https://github.com/dexie/Dexie.js/blob/v3.2.0/dist/dexie.min.js
+Dexie 3.2.7:
+https://github.com/dexie/Dexie.js/blob/v3.2.7/dist/dexie.min.js
 
 DOMPurify 3.2.3:
 https://github.com/cure53/DOMPurify/blob/3.2.3/dist/purify.min.js
